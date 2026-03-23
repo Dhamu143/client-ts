@@ -1,7 +1,7 @@
 {
   "name": "android-sms-gateway",
   "license": "Apache-2.0",
-  "description": "A JS/TS client library for sending and managing SMS messages via the SMS Gateway for Android™",
+  "description": "A JS/TS client library for sending and managing SMS messages via the SMS Gateway for Android\u2122",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/android-sms-gateway/client-ts.git"
@@ -32,13 +32,15 @@
   ],
   "devDependencies": {
     "bun-plugin-dts": "^0.4.0",
-    "bun-types": "latest"
+    "bun-types": "latest",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
   },
   "peerDependencies": {
     "typescript": "^5.0.0"
   },
   "scripts": {
-    "build": "bun run build.mjs",
+    "build": "node init && bun run build.mjs",
     "prepublishOnly": "bun run build"
   }
 }
